@@ -18,7 +18,7 @@ Google Scholar discovers scholarly documents hosted on other sites. Its inclusio
 
 ## Submission readiness
 
-The draft needs final author review, a completed empirical evaluation for performance claims, a chosen scholarly venue or repository, and approval of the final typeset PDF. GitHub hosting is now in place, but GitHub Pages still needs its publishing source enabled in repository settings. A workshop or research-proposal track may accept early work under its own current rules. Venue availability and deadlines must be checked when the author chooses a route.
+The draft needs final author review, a completed empirical evaluation for performance claims, a chosen scholarly venue or repository, and approval of the final typeset PDF. GitHub Pages is enabled for the user-site repository; verify the rendered URL at [jebastinsu.github.io](https://jebastinsu.github.io/). A workshop or research-proposal track may accept early work under its own current rules. Venue availability and deadlines must be checked when the author chooses a route.
 
 ## Directly related code-review research
 
