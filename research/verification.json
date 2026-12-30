@@ -1,0 +1,14 @@
+{
+  "tests_run": 42,
+  "passed": 40,
+  "skipped_entries": 2,
+  "failures": 0,
+  "errors": 0,
+  "skip_reasons": [
+    "Sandbox prohibits local TCP listeners",
+    "opt-in browser integration"
+  ],
+  "live_model_evaluated": false,
+  "live_browser_evaluated": false,
+  "live_http_integration_evaluated": false
+}

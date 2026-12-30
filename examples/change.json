@@ -1,0 +1,11 @@
+{
+  "type":"mixed",
+  "security_sensitive":false,
+  "shared_component":false,
+  "public_api":false,
+  "data_migration":false,
+  "irreversible":false,
+  "cross_repository":false,
+  "impact_complete":true,
+  "assessed_by":"Synthetic demo scope only; replace with an accountable assessment for real PRs"
+}

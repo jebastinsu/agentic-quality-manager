@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-quality-manager"
+version = "0.1.0"
+description = "Requirements-first functional review and executable quality gates"
+requires-python = ">=3.11"
+
+[project.scripts]
+aqm = "aqm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aqm*"]
+
+[tool.setuptools.package-data]
+aqm = ["adapters/*.mjs"]

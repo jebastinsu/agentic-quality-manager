@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "product": "Subscription UI and order service demonstration",
+  "approved_by": "Example product owner; synthetic demonstration",
+  "product_context": [
+    "UI route /ui_fixture.html has a textbox with accessible name Email, a Subscribe button, and a result region with test id result.",
+    "Backend POST /orders accepts JSON quantity. Prices are represented in integer cents. Test environments are disposable."
+  ],
+  "requirements": [
+    {"id":"UI-1","text":"Submitting a valid email displays exactly Subscribed in the result region.","source":"Synthetic product brief section 1","priority":"critical","platforms":["chromium"]},
+    {"id":"ORDER-1","text":"An order with quantity 2 returns HTTP 201, quantity 2, and total_cents 2000.","source":"Synthetic API contract section 1","priority":"critical","platforms":["http"]},
+    {"id":"ORDER-2","text":"An order with quantity 0 returns HTTP 422 and error invalid_quantity.","source":"Synthetic API contract section 2","priority":"critical","platforms":["http"]}
+  ]
+}

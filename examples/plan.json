@@ -1,0 +1,13 @@
+{
+  "unresolved_questions": [],
+  "cases": [
+    {"id":"subscribe","requirement_ids":["UI-1"],"purpose":"Valid email produces the specified confirmation","kind":"ui","platform":"chromium","steps":[
+      {"op":"goto","path":"/ui_fixture.html"},
+      {"op":"fill","locator":{"role":"textbox","name":"Email"},"value":"jd@example.test"},
+      {"op":"click","locator":{"role":"button","name":"Subscribe"}},
+      {"op":"expect_text","locator":{"test_id":"result"},"text":"Subscribed"}
+    ]},
+    {"id":"order-valid","requirement_ids":["ORDER-1"],"purpose":"Valid quantity produces a correctly priced order","kind":"backend","platform":"http","request":{"method":"POST","path":"/orders","json":{"quantity":2}},"assertions":[{"type":"status","equals":201},{"type":"json","path":"$.quantity","equals":2},{"type":"json","path":"$.total_cents","equals":2000}]},
+    {"id":"order-zero","requirement_ids":["ORDER-2"],"purpose":"Zero quantity is rejected","kind":"backend","platform":"http","request":{"method":"POST","path":"/orders","json":{"quantity":0}},"assertions":[{"type":"status","equals":422},{"type":"json","path":"$.error","equals":"invalid_quantity"}]}
+  ]
+}

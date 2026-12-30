@@ -1,0 +1,8 @@
+{
+  "mapping_reviewed": true,
+  "mandatory_case_ids": ["order-valid"],
+  "components": [
+    {"id":"orders","repository":"backend","paths":["service/orders/*"],"case_ids":["order-zero"],"consumers":["checkout"]},
+    {"id":"checkout","repository":"web","paths":["src/checkout/*"],"case_ids":["subscribe"],"consumers":[]}
+  ]
+}

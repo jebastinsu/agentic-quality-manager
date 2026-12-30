@@ -1,0 +1,48 @@
+setUpClass (test_backend.BackendTests) ... skipped 'Sandbox prohibits local TCP listeners'
+test_artifact_excludes_body_and_payload (test_backend.BackendWithoutSocketsTests.test_artifact_excludes_body_and_payload) ... ok
+test_body_limit_errors (test_backend.BackendWithoutSocketsTests.test_body_limit_errors) ... ok
+test_incorrect_json_value_fails (test_backend.BackendWithoutSocketsTests.test_incorrect_json_value_fails) ... ok
+test_invalid_json_errors (test_backend.BackendWithoutSocketsTests.test_invalid_json_errors) ... ok
+test_missing_path_fails (test_backend.BackendWithoutSocketsTests.test_missing_path_fails) ... ok
+test_no_assertions_errors_before_network (test_backend.BackendWithoutSocketsTests.test_no_assertions_errors_before_network) ... ok
+test_origin_escape_errors_before_network (test_backend.BackendWithoutSocketsTests.test_origin_escape_errors_before_network) ... ok
+test_status_and_json_pass (test_backend.BackendWithoutSocketsTests.test_status_and_json_pass) ... ok
+test_type_sensitive_json_equality (test_backend.BackendWithoutSocketsTests.test_type_sensitive_json_equality) ... ok
+test_unknown_assertion_errors_before_network (test_backend.BackendWithoutSocketsTests.test_unknown_assertion_errors_before_network) ... ok
+test_freeze_and_select_regression_through_cli (test_cli.CliTests.test_freeze_and_select_regression_through_cli) ... ok
+test_mcp_stdio_handshake_and_tool_inventory (test_cli.CliTests.test_mcp_stdio_handshake_and_tool_inventory) ... ok
+test_code_fields_rejected_before_planning (test_core.QualityTests.test_code_fields_rejected_before_planning) ... ok
+test_complete_evidence_is_shadow_allow (test_core.QualityTests.test_complete_evidence_is_shadow_allow) ... ok
+test_cross_repo_regression_preserves_baseline (test_core.QualityTests.test_cross_repo_regression_preserves_baseline) ... ok
+test_duplicate_result_is_rejected (test_core.QualityTests.test_duplicate_result_is_rejected) ... ok
+test_error_requires_review (test_core.QualityTests.test_error_requires_review) ... ok
+test_failure_overrides_high_coverage (test_core.QualityTests.test_failure_overrides_high_coverage) ... ok
+test_false_pass_without_assertions_requires_review (test_core.QualityTests.test_false_pass_without_assertions_requires_review) ... ok
+test_freeze_detects_tampering (test_core.QualityTests.test_freeze_detects_tampering) ... ok
+test_high_risk_needs_human_review (test_core.QualityTests.test_high_risk_needs_human_review) ... ok
+test_mcp_rejects_unconfigured_target (test_core.QualityTests.test_mcp_rejects_unconfigured_target) ... ok
+test_missing_case_results_require_review (test_core.QualityTests.test_missing_case_results_require_review) ... ok
+test_missing_platform_obligation_cannot_pass (test_core.QualityTests.test_missing_platform_obligation_cannot_pass) ... ok
+test_partially_executed_assertions_cannot_pass (test_core.QualityTests.test_partially_executed_assertions_cannot_pass) ... ok
+test_planner_has_no_workspace_or_code_context (test_core.QualityTests.test_planner_has_no_workspace_or_code_context) ... ok
+test_review_gap_blocks (test_core.QualityTests.test_review_gap_blocks) ... ok
+test_stale_build_review_requires_review (test_core.QualityTests.test_stale_build_review_requires_review) ... ok
+test_stale_plan_execution_is_rejected (test_core.QualityTests.test_stale_plan_execution_is_rejected) ... ok
+test_unknown_impact_needs_review (test_core.QualityTests.test_unknown_impact_needs_review) ... ok
+test_unknown_requirement_is_rejected (test_core.QualityTests.test_unknown_requirement_is_rejected) ... ok
+test_unmapped_change_marks_impact_incomplete (test_core.QualityTests.test_unmapped_change_marks_impact_incomplete) ... ok
+test_unresolved_requirement_requires_review (test_core.QualityTests.test_unresolved_requirement_requires_review) ... ok
+test_workers_persist_case_results_and_refuse_run_overwrite (test_core.QualityTests.test_workers_persist_case_results_and_refuse_run_overwrite) ... ok
+test_external_navigation_is_rejected (test_ui.UiProtocolTests.test_external_navigation_is_rejected) ... ok
+test_missing_assertions_cannot_pass (test_ui.UiProtocolTests.test_missing_assertions_cannot_pass) ... ok
+test_real_browser_pass_and_bug_detection (test_ui.UiProtocolTests.test_real_browser_pass_and_bug_detection) ... skipped 'opt-in browser integration'
+test_unknown_operation_fails_before_browser (test_ui.UiProtocolTests.test_unknown_operation_fails_before_browser) ... ok
+test_unknown_step_field_is_rejected (test_ui.UiProtocolTests.test_unknown_step_field_is_rejected) ... ok
+test_unsupported_platform_is_error (test_ui.UiProtocolTests.test_unsupported_platform_is_error) ... ok
+test_assertion_failure_is_preserved (test_ui_control_flow.UiControlFlowTests.test_assertion_failure_is_preserved) ... ok
+test_complete_ui_assertion_returns_gate_compatible_evidence (test_ui_control_flow.UiControlFlowTests.test_complete_ui_assertion_returns_gate_compatible_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.453s
+
+OK (skipped=2)
